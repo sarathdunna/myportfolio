@@ -33,5 +33,5 @@ Then visit http://localhost:5500.
 ## Contact
 
 - Email: dunna.sarathkumar@gmail.com
-- LinkedIn: [sarathkumardunnapapagari-cloudcomputing](https://www.linkedin.com/in/sarathkumardunnapapagari-cloudcomputing)
+- LinkedIn: [sarathkumar-dunnapapagari](https://www.linkedin.com/in/sarathkumar-dunnapapagari)
 - GitHub: [sarathdunna](https://github.com/sarathdunna)
