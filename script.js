@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Rotating role text
   const rotator = document.getElementById('rotator');
-  const roles = ['Cloud Engineer', 'DevOps Engineer', 'Python Developer', 'Java Developer'];
+  const roles = ['Machine Learning Engineer', 'Computer Vision Engineer', 'Data Scientist', 'Python Developer'];
   let r = 0;
   setInterval(() => {
     rotator.classList.add('out');
