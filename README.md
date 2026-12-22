@@ -1,17 +1,17 @@
 # Sarathkumar Dunnapapagari — Portfolio
 
-Personal portfolio of **Sarathkumar Dunnapapagari**: M.Tech CSE student and B.Tech IT graduate, open to full-time Data Analyst and ML roles.
+Personal portfolio of **Sarathkumar Dunnapapagari**: M.Tech CSE student and B.Tech IT graduate, open to full-time AI/ML Engineer roles.
 
 **Live site:** https://sarathdunna.github.io/myportfolio/
 
 ## What's on the site
 
-- **About:** journey from civil engineering to data, plus the roles I'm targeting
+- **About:** journey from civil engineering to AI, plus the roles I'm targeting
 - **Experience:** AWS Cloud, Data Science & ML, and Python Developer internships, plus industrial training
 - **Skills:** AWS (EC2, S3, IAM), GCP, Python, Java, C, PyTorch, scikit-learn, YOLOv8, FastAPI, React, Docker
-- **Projects:** Data Analyst + ML Agent ([live demo](https://data-analyst-ml-agent.onrender.com)), Construction Site Safety Monitor, EmoMusic, plus smaller ML and web projects
+- **Projects:** Data Analyst + ML Agent ([live demo](https://data-analyst-ml-agent.onrender.com)), Construction Site Safety Monitor, EmoMusic, MediNova, plus smaller ML and web projects
 - **Education and certifications**
-- **Resume download:** [Data Analyst resume (PDF)](Sarathkumar_Data_Analyst_Resume.pdf)
+- **Resume download:** [AI/ML resume (PDF)](Sarathkumar_AI_ML_Resume.pdf)
 
 ## Features
 
