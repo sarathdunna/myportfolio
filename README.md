@@ -35,3 +35,7 @@ Then visit http://localhost:5500.
 - Email: dunna.sarathkumar@gmail.com
 - LinkedIn: [sarathkumar-dunnapapagari](https://www.linkedin.com/in/sarathkumar-dunnapapagari)
 - GitHub: [sarathdunna](https://github.com/sarathdunna)
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
